@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "nome": "Ricardo Barbosa",
+        "email": "ricadom@gmail.com",
+        "senha_hash": "scrypt:32768:8:1$B3RBmJYdQDq1mRnv$a078efe79315d9170e1f099bb1a371292193907360581de79fd04338f93a6785ead40916e1b377ebd0c9861c17a9f0f4d6e0ce446022cc490e458474bc517258",
+        "data_nasc": "2000-09-14"
+    }
+]
